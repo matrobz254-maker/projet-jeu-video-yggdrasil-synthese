@@ -128,6 +128,7 @@ Insérez l'image ici
 - Pourquoi il pourrait attirer des contributeurs : ...
 
 ## 8. Sources et crédits
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/24a54630-d87d-4fac-b5f6-f5e2f5af3329" />
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
