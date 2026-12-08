@@ -137,10 +137,10 @@ Insérez l'image ici
 
 - Ce qui rend le projet innovant : le mélange entre les différents style de jeux vidéo qui forme l'ultime divertissement d'action/rpg
 - Ce qui le distingue de la concurrence : la variation qu'offre le monde avec la multitude de royaume présent dans le jeu
-- Pourquoi il pourrait attirer des contributeurs : parce qu'il est rempli de divertissement, d'action 
+- Pourquoi il pourrait attirer des contributeurs : parce qu'il est rempli de divertissement, d'actions et d'expériences hors du commun 
 ## 8. Sources et crédits
 
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu des images | moodboard et diagramme des mécanniques : généré par IA : ChatGPT
