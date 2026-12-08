@@ -126,6 +126,7 @@ Insérez l'image ici
 ## 6. Le plan de financement
 
 | Palier | Récompense |
+|---|---|
 | 1 | recevoir une copie numérique du jeu et des remerciements dans le crédits |
 | 2 | recevoir le jeu, un livre numérique qui présente les personnages et les royaumes, ainsi qu'un accès à des fonds d'écran exclusifs relié aux royaumes |
 | 3 | avoir tout le contenu du palier 2, une édition spéciale du jeu et son nom dans les crédits comme membre fondateur du projet |
