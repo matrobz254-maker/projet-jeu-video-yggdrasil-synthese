@@ -22,7 +22,7 @@ Ce qui est important pour ce public :
 ### La concurrence
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-|Zelda| diversité territoriale |pas multiplatformes|le style fantastique|
+| Zelda | diversité territoriale | pas multiplatformes | le style fantastique |
 | Fornite | limites d'armes infinis | Du nouveau pas permanent | la diversité des skins |
 | GTA Online | missions et coopération  | Bug | originalité |
 
