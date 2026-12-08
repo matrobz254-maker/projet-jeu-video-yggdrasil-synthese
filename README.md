@@ -23,13 +23,13 @@ Ce qui est important pour ce public :
 
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 | Zelda | diversité territoriale | pas multiplatformes | le style fantastique |
-| Fornite | limites d'armes infinis | Du nouveau pas permanent | la diversité des skins |
-| GTA Online | missions et coopération  | Bug | originalité |
+| Fornite | limites d'armes infinis | du nouveau pas permanent | la diversité des vêtements |
+| GTA Online | missions et coopération  | bogues | originalité |
 
 ## 2. Le concept
 
 - Catégorie et genre : Action et RPG
-- Plateforme(s) : PC, XBOX, PS, Switch
+- Plateforme(s) : PC, XBOX, PS et Switch
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Jake, un jeune guerrier, qui doit traverser des royaumes du monde Yggdrasil pour connaître une histoire/fin/expérience incroyable
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : Environ 15 à 25 heures/découvrir des secrets de débloquer de nouvelles armes et de relever des défis supplémentaires
 
@@ -55,7 +55,7 @@ Ce qui est important pour ce public :
 
 ### En quoi le concept répond aux attentes du public
 
-Le concept répond aux attentes du public en combinant action, fusillades, exploration et d'innombrables défis interactifs
+le concept répond aux attentes du public en combinant action, fusillades, exploration et d'innombrables défis interactifs
 
 ## 3. La direction artistique (moodboard)
 
@@ -88,57 +88,55 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : Développer l'histoire du jeu, les personnages principales et les royaumes
-- Tâche : Créer la visualisation des environnements, des ennemis, des armes et les personnages secondaires
-- Tâche : Définir les mécaniques de jeu ex: les combats
+- Tâche : développer l'histoire du jeu, les personnages principales et les royaumes
+- Tâche : créer la visualisation des environnements, des ennemis, des armes et les personnages secondaires
+- Tâche : définir les mécaniques de jeu ex: les combats
 - Intervenants : Je suis le game designer, scénariste, directeur artistique, concepteur de niveaux et programmeur de ce magnifique jeu
-- Livrable de fin de phase : ...
+- Livrable de fin de phase : un document qui explique le plan du jeu vidéo (ce que le jeu comporte)
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : création de l'environnement, du monde d'Yggdrasil
+- Tâche : la programmation
+- Tâche : concevoir les missions élaborés, faire l'audio, sonorisation
+- Intervenants : programmeurs, Stéphane, illustreur numérique, Dominic, bruiteur, Daryl
+- Livrable de fin de phase : version du jeu qui peut être joué
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : tester, réparer, recommencer ce cylce jusqu'à ce qu'il y aille le moins de bogues perçu facilement
+- Tâche : rendre les graphismes réalistes 
+- Tâche : publié une annonce et un trailer du jeu vidéo sur YouTube qui fera jaser sur les réseaux et demander de la pub à des youtubeurs français
+- Intervenants : tous ceux qui participe à la création du jeux vidéo
+- Livrable de fin de phase : version du jeu finale, bogues réglé et les testeurs sont contents de leur réussite
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : regarder les gens jouer et mettre à jour les bogues
+- Tâche : retester le jeu pour avoir du plaisir
+- Tâche : publier de nouvelles informations sur le jeu vidéo sur les réseaux sociaux comme quel boss combattre en dernier ou encore des énigmes pour déchiffrer des easters eggs 
+- Intervenants : des pogrammeurs, développeurs, service à la clientèle, testeurs et équipe de gestion
+- Livrable (ou mesure de succès) : un jeu stable et apprécié des joueurs avec surtout, une communauté active et des mises à jour régulières et une bonne note en général sur le jeu.
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : le prix du développement du jeu et trouver à peu près 100 personnes qui prêtent leur temps ainsi que leur voix (solution : établir un calendrier précis, diviser les tâches avec plusieurs personnes et respecter l'horaire du projet)
+- Risque 2 : des bogues de caca mou (solution : faire d'incalculables nombres de tests)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
-|---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | recevoir une copie numérique du jeu et des remerciements dans le crédits |
+| 2 | recevoir le jeu, un livre numérique qui présente les personnages et les royaumes, ainsi qu'un accès à des fonds d'écran exclusifs relié aux royaumes |
+| 3 | avoir tout le contenu du palier 2, une édition spéciale du jeu et son nom dans les crédits comme membre fondateur du projet |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : (pourquoi elle rejoint le public cible) : établir des courses de "deadline" pour voir qui sont les gens les plus rapides à cliquer sur la vidéo qui annonces des éléments du jeu intéressant
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
-
+- Ce qui rend le projet innovant : le mélange entre les différents style de jeux vidéo qui forme l'ultime divertissement d'action/rpg
+- Ce qui le distingue de la concurrence : la variation qu'offre le monde avec la multitude de royaume présent dans le jeu
+- Pourquoi il pourrait attirer des contributeurs : parce qu'il est rempli de divertissement, d'action 
 ## 8. Sources et crédits
 
 
