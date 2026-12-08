@@ -20,8 +20,8 @@ Ce qui est important pour ce public :
 - La progression : débloquer de nouvelles armes, améliorer son équipement puis découvrir de nouveaux obstacles, pouvoirs, ennemis, et etc
 
 ### La concurrence
-
 | Jeu comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
+|---|---|---|---|
 | Zelda | diversité territoriale | pas multiplatformes | le style fantastique |
 | Fornite | limites d'armes infinis | du nouveau pas permanent | la diversité des vêtements |
 | GTA Online | missions et coopération  | bogues | originalité |
